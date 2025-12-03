@@ -1,0 +1,24 @@
+{
+  "name": "api-automation-platform",
+  "version": "1.0.0",
+  "description": "接口自动化测试平台",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "element-plus": "^2.3.8",
+    "axios": "^1.5.0",
+    "monaco-editor": "^0.40.0",
+    "@monaco-editor/loader": "^1.4.0",
+    "jsonpath": "^1.1.1",
+    "xpath": "^0.0.32",
+    "xmldom": "^0.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "vite": "^4.4.9"
+  }
+}
